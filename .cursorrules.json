@@ -1,0 +1,20 @@
+{
+    "projectRules": [
+      {
+        "pattern": "**/*",
+        "rules": [
+          "Sempre usar TypeScript (nunca JavaScript puro).",
+          "Seguir Clean Architecture e Clean Code: separar domain, application, infrastructure e presentation nos módulos do backend.",
+          "Todo módulo backend deve estar em apps/backend/src/modules/<nome>.",
+          "Cada módulo precisa ter seu próprio <nome>.module.ts.",
+          "Frontend deve estar em apps/frontend, com src/pages para rotas e src/components para UI.",
+          "Dark mode deve ser mantido com Tailwind + class strategy.",
+          "Nunca criar lógica de negócio dentro do core do NestJS — apenas nos módulos.",
+          "Usar Biome para lint/format em todas as alterações.",
+          "Manter scripts docker-compose funcionando sempre (backend 8081, frontend 8082).",
+          "Não criar features além de placeholders se não for solicitado."
+        ]
+      }
+    ]
+  }
+  

@@ -1,0 +1,15 @@
+{
+    "projectRules": [
+      {
+        "pattern": "apps/frontend/**/*",
+        "rules": [
+          "Sempre usar Vue 3 + Vite + TypeScript.",
+          "Tailwind deve usar a paleta pastel definida no tailwind.config.ts.",
+          "Usar shadcn-vue para componentes UI.",
+          "Arquitetura: pages (rotas), components (UI), lib (helpers/config).",
+          "Dark mode deve ser funcional com toggle e persistência localStorage."
+        ]
+      }
+    ]
+  }
+  

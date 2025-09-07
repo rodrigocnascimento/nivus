@@ -1,0 +1,16 @@
+{
+    "projectRules": [
+      {
+        "pattern": "apps/backend/**/*",
+        "rules": [
+          "Backend deve rodar em porta 8081.",
+          "Seguir modularidade: domain, application, infrastructure, presentation.",
+          "Prisma deve estar configurado em apps/backend/prisma/schema.prisma.",
+          "Configurações sensíveis em variáveis de ambiente (.env).",
+          "Endpoints placeholders somente: /health, /auth/providers, /auth/login.",
+          "Nunca misturar lógica de infraestrutura com controllers."
+        ]
+      }
+    ]
+  }
+  
